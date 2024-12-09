@@ -55,7 +55,7 @@ app
 
 
 
-### 그래서 intercepting, parallel 같이 쓰려면??
+## 그래서 intercepting, parallel 같이 쓰려면??
 ```bash
 app
 ├── home
